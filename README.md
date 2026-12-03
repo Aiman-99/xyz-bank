@@ -150,7 +150,8 @@ client/src          React app (Login, CustomerView, ManagerView, api.ts)
 ```
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the data model, the concurrency
-guarantee, trade-offs and known limitations.
+guarantee, trade-offs and known limitations, and [AGENTS.md](AGENTS.md) for
+contributor / AI-agent guidance (commands, rules that must not be broken).
 
 ## Scope
 
